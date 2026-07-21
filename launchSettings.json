@@ -6,7 +6,7 @@
     }
   },
   "AllowedHosts": "*",
-  "ConnectionStrings": {
-    "Database": " Server=localhost;Port=5432;Database=CatalogDb;User Id=postgres:Password=postgres;Include Error Detail=true"
-  }
+    "ConnectionStrings": {
+        "Database": " postgresql://neondb_owner:npg_zmePu9SQ6xWN@ep-square-sun-awbj9t1y-pooler.c-12.us-east-1.aws.neon.tech/CatalogDb?sslmode=require&channel_binding=require"
+    }
 }
