@@ -52,11 +52,7 @@ builder.Services.AddCors(options =>
     options.AddPolicy("VuePolicy", policy =>
     {
         policy
-            .WithOrigins(
-                "http://localhost:5173"
-            // Cuando publiques Vue:
-            // "https://tu-frontend.onrender.com"
-            )
+            .AllowAnyOrigin()
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
