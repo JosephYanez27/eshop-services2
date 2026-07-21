@@ -1,12 +1,12 @@
 {
-  "Logging": {
-    "LogLevel": {
-      "Default": "Information",
-      "Microsoft.AspNetCore": "Warning"
-    }
-  },
-  "AllowedHosts": "*",
+    "Logging": {
+        "LogLevel": {
+            "Default": "Information",
+            "Microsoft.AspNetCore": "Warning"
+        }
+    },
+    "AllowedHosts": "*",
     "ConnectionStrings": {
-        "Database": " postgresql://neondb_owner:npg_zmePu9SQ6xWN@ep-square-sun-awbj9t1y-pooler.c-12.us-east-1.aws.neon.tech/CatalogDb?sslmode=require&channel_binding=require"
+        "Database": "Host=ep-square-sun-awbj9t1y-pooler.c-12.us-east-1.aws.neon.tech;Port=5432;Database=CatalogDb;Username=neondb_owner;Password=npg_zmePu9SQ6xWN;SSL Mode=Require;Channel Binding=require"
     }
 }
